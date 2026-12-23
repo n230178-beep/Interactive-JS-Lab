@@ -24,6 +24,14 @@ function consex(){
     const college = "RGUKT canteen";
     document.write(college);
 }
+function addition() {
+    let a = Number(prompt("Enter first number:"));
+    let b = Number(prompt("Enter second number:"));
+
+    let sum = a + b;
+
+    document.write("Addition =", sum);
+}
 const canteenName="RGUKT Canteen";
 function displayCanteen(){
     console.log(canteenName);
