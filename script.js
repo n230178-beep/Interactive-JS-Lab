@@ -8,6 +8,22 @@ function addition(){
     console.log("sum=",c);
 }
 addition();*/
+function myfunction(){
+    var name = "Biryani";
+    document.write(name+"\n");
+    name = "Idly";
+    document.write(name);
+}
+function letex(){
+    let friedRice = 45;
+   document.write(friedRice +"\n");
+   friedRice = 50;
+   document.write(friedRice);
+}
+function consex(){
+    const college = "RGUKT canteen";
+    document.write(college);
+}
 const canteenName="RGUKT Canteen";
 function displayCanteen(){
     console.log(canteenName);

@@ -2,13 +2,14 @@
 <html>
     <head>
         <link rel="stylesheet" href="style.css">
+        <script src="script.js"></script>
         <title>
             Campus Canteen
         </title>
     </head>
     <body>
         <header>
-            <h1>Campus Canteen</h1>
+            <h1>Java Script</h1>
         </header>
         <nav>
            <a href="#Home">Home</a> 
@@ -19,10 +20,55 @@
            <a href="popups">Popup Boxes</a>
            <a href="menu">Menu</a>
         </nav>
-        <div ><h3>Variables</h3> </div>
-        <div ><h3>Functions</h3></div>
-        <div ><h3>Events</h3> </div>
-        <div ><h3>Events triggers </h3></div>
-        <div > <h3>popups </h3></div>
+         <h2>What is java Script</h2>
+         <p>JavaScript is a high-level programming language mainly used to make websites interactive, dynamic and responsive.It allows developers to add functionality to websites. Without JavaScript, most websites would only display static content, such as text, images, headings and links.</p>
+         <h2>Why do we use JavaScript?</h2>
+         <p>JavaScript is used to make websites more attractive and user-friendly by providing different functionalities.</p>
+        <div id =variables ><h2>Variables</h2>
+            <h3>What are variables ?</h3>
+            <p>Variables are containers used to store data or information in a program. They allow programmers to store, access and modify values whenever required.they three types of variables</p>
+                <ol><li>var</li><li>let</li><li>const</li></ol>
+                <h3>1.var</h3>
+                <p>var is a keyword in JavaScript used to declare variables. Its value can be reassigned  and redeclared.</p>
+                <pre>
+ Ex:var name = "Biryani";
+    console.log(name);
+    name = "Idly";
+    console.log(name);
+                </pre>
+            <button type="button" onclick=myfunction() >Run</button>
+            <h3>2.let</h3>
+            <p>let is a keyword in JavaScript used to declare variables. Its value can be changed, but it cannot be redeclared in the same scope.</p>         
+<pre>
+let friedRice = 45;
+console.log(friedRice);
+friedRice = 50;
+console.log(friedRice);
+</pre>
+<button type="button" onclick=letex() >Run</button>
+<h3>3.const</h3>
+<p>const is a keyword in JavaScript used to declare variables whose values cannot be reassigned after declaration.</p>
+<pre>
+const college = "RGUKT canteen";
+console.log(college);
+</pre>
+<button type="button" onclick=consex() >Run</button>
+        </div>
+        <div id="functions" ><h2>Functions</h2>
+        <h3>what is function ?</h3>
+        <p>A function in JavaScript is a block of reusable code designed to perform a specific task. It executes when it is called. Functions help reduce code repetition and make programs easier to understand and maintain.</p>
+        <h3>function Syntax :</h3>
+<pre>
+function functionName() {
+    // statements
+}
+
+functionName();
+</pre>
+        </div>
+        <div id="events" ><h2>Events</h2> </div>
+        <div id="triggers"><h2>Events triggers </h2></div>
+        <div id="popups"> <h2>popups </h2></div>
+       
     </body>
 </html>
