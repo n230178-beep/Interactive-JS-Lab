@@ -17,7 +17,7 @@
            <a href="#functions">Functions</a>
            <a href="#events">Events</a>
            <a href="#triggers">Event Triggers</a>
-           <a href="popups">Popup Boxes</a>
+           <a href="#popups">Popup Boxes</a>
            <a href="menu">Menu</a>
         </nav>
          <h2>What is java Script</h2>
@@ -37,6 +37,8 @@
     console.log(name);
                 </pre>
             <button type="button" onclick=myfunction() >Run</button>
+            <p id='ex1'></p>
+            <p id="ex11"></p>
             <h3>2.let</h3>
             <p>let is a keyword in JavaScript used to declare variables. Its value can be changed, but it cannot be redeclared in the same scope.</p>         
 <pre>
@@ -46,6 +48,8 @@ friedRice = 50;
 console.log(friedRice);
 </pre>
 <button type="button" onclick=letex() >Run</button>
+<p id='ex2'></p>
+<p id="ex22"></p>
 <h3>3.const</h3>
 <p>const is a keyword in JavaScript used to declare variables whose values cannot be reassigned after declaration.</p>
 <pre>
@@ -53,6 +57,7 @@ const college = "RGUKT canteen";
 console.log(college);
 </pre>
 <button type="button" onclick=consex() >Run</button>
+<p id="ex3"></p>
         </div>
         <div id="functions" ><h2>Functions</h2>
         <h3>what is function ?</h3>
@@ -75,17 +80,25 @@ functionName();
            document.write("Addition =", sum);
         }
 </pre>
+<input type="number" id="num1" placeholder="enter your first num"><br>
+<input type="number" id="num2" placeholder="enter your first num"><br>
 <button type="button" onclick=addition() >Run</button>
+<p id="ex4"></p>
         </div>
         <div id="events" ><h2>Events</h2>
         <h3>what is event ?</h3>
-        <p>An event in JavaScript is an action or occurrence that happens in a webpage, such as clicking a button, pressing a key, moving the mouse or submitting a form. JavaScript can detect these events and execute a function in response.</p>
-        
-        
-        
+        <p>An event in JavaScript is an action or occurrence that happens in a webpage, such as clicking a button, pressing a key, moving the mouse or submitting a form. JavaScript can detect these events and execute a function in response.</p>  
         </div>
-        <div id="triggers"><h2>Events triggers </h2></div>
-        <div id="popups"> <h2>popups </h2></div>
+        <div id="triggers">
+            <h2>Events triggers </h2>
+            <h3> what is Event triggers ?</h3>
+            <p>Event triggers in JavaScript are actions or conditions that cause an event to occur and execute a specific function.</p>
+        </div>
+        <div id="popups">
+             <h2>popups </h2>
+             <h3>what is popups ?</h3>
+             <p>Popups in JavaScript are small message boxes or windows that appear on the screen to display information, ask for confirmation, or get input from the user.</p>
+            </div>
        
     </body>
 </html>
