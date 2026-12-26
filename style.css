@@ -191,16 +191,17 @@ footer p {
 
     nav a {
         display: inline-block;
-        margin: 8px;
+        margin: 5px;
+        font-size: 14px;
     }
 
     section {
         width: 95%;
-        padding: 25px 15px;
+        padding:18px;
     }
 
     header h1 {
-        font-size: 27px;
+        font-size: 28px;
     }
 
     .food-container {
