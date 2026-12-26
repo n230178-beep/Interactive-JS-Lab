@@ -1,104 +1,103 @@
-<!DOCTYPE.html>
-<html>
-    <head>
-        <link rel="stylesheet" href="style.css">
-        <script src="script.js"></script>
-        <title>
-            Campus Canteen
-        </title>
-    </head>
-    <body>
-        <header>
-            <h1>Java Script</h1>
-        </header>
-        <nav>
-           <a href="#Home">Home</a> 
-           <a href="#variables">Variables & Scope</a>
-           <a href="#functions">Functions</a>
-           <a href="#events">Events</a>
-           <a href="#triggers">Event Triggers</a>
-           <a href="#popups">Popup Boxes</a>
-           <a href="menu">Menu</a>
-        </nav>
-         <h2>What is java Script</h2>
-         <p>JavaScript is a high-level programming language mainly used to make websites interactive, dynamic and responsive.It allows developers to add functionality to websites. Without JavaScript, most websites would only display static content, such as text, images, headings and links.</p>
-         <h2>Why do we use JavaScript?</h2>
-         <p>JavaScript is used to make websites more attractive and user-friendly by providing different functionalities.</p>
-        <div id =variables ><h2>Variables</h2>
-            <h3>What are variables ?</h3>
-            <p>Variables are containers used to store data or information in a program. They allow programmers to store, access and modify values whenever required.they three types of variables</p>
-                <ol><li>var</li><li>let</li><li>const</li></ol>
-                <h3>1.var</h3>
-                <p>var is a keyword in JavaScript used to declare variables. Its value can be reassigned  and redeclared.</p>
-                <pre>
- Ex:var name = "Biryani";
-    console.log(name);
-    name = "Idly";
-    console.log(name);
-                </pre>
-            <button type="button" onclick=myfunction() >Run</button>
-            <p id='ex1'></p>
-            <p id="ex11"></p>
-            <h3>2.let</h3>
-            <p>let is a keyword in JavaScript used to declare variables. Its value can be changed, but it cannot be redeclared in the same scope.</p>         
-<pre>
-let friedRice = 45;
-console.log(friedRice);
-friedRice = 50;
-console.log(friedRice);
-</pre>
-<button type="button" onclick=letex() >Run</button>
-<p id='ex2'></p>
-<p id="ex22"></p>
-<h3>3.const</h3>
-<p>const is a keyword in JavaScript used to declare variables whose values cannot be reassigned after declaration.</p>
-<pre>
-const college = "RGUKT canteen";
-console.log(college);
-</pre>
-<button type="button" onclick=consex() >Run</button>
-<p id="ex3"></p>
-        </div>
-        <div id="functions" ><h2>Functions</h2>
-        <h3>what is function ?</h3>
-        <p>A function in JavaScript is a block of reusable code designed to perform a specific task. It executes when it is called. Functions help reduce code repetition and make programs easier to understand and maintain.</p>
-        <h3>function Syntax :</h3>
-<pre>
-function functionName() {
-    // statements
-}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campus Canteen</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
 
-functionName();
-</pre>
-<pre>
-  ex: function addition() {
-           let a = Number(prompt("Enter first number:"));
-           let b = Number(prompt("Enter second number:"));
+<header>
+    <h1>Campus Canteen</h1>
+    <p>Fresh Food | Happy Campus</p>
+</header>
 
-           let sum = a + b;
+<nav>
+    <a href="#home">Home</a>
+    <a href="#variables">Variables & Scope</a>
+    <a href="#functions">Functions</a>
+    <a href="#events">Events</a>
+    <a href="#triggers">Event Triggers</a>
+    <a href="#popups">Popup Boxes</a>
+    <a href="#menu">Food Menu</a>
+</nav>
 
-           document.write("Addition =", sum);
-        }
-</pre>
-<input type="number" id="num1" placeholder="enter your first num"><br>
-<input type="number" id="num2" placeholder="enter your first num"><br>
-<button type="button" onclick=addition() >Run</button>
-<p id="ex4"></p>
-        </div>
-        <div id="events" ><h2>Events</h2>
-        <h3>what is event ?</h3>
-        <p>An event in JavaScript is an action or occurrence that happens in a webpage, such as clicking a button, pressing a key, moving the mouse or submitting a form. JavaScript can detect these events and execute a function in response.</p>  
-        </div>
-        <div id="triggers">
-            <h2>Events triggers </h2>
-            <h3> what is Event triggers ?</h3>
-            <p>Event triggers in JavaScript are actions or conditions that cause an event to occur and execute a specific function.</p>
-        </div>
-        <div id="popups">
-             <h2>popups </h2>
-             <h3>what is popups ?</h3>
-             <p>Popups in JavaScript are small message boxes or windows that appear on the screen to display information, ask for confirmation, or get input from the user.</p>
-            </div>
-       
-    </body>
+<section id="home">
+    <h2>Welcome to Campus Canteen!</h2>
+    <p>Enjoy delicious food at affordable prices.</p>
+</section>
+
+<section id="variables">
+    <h2>JavaScript Variables & Scope</h2>
+    <p>Explore var, let, const and different types of scope.</p>
+    <button onclick="exploreVariables()">Explore Variable Scope</button>
+</section>
+
+<section id="functions">
+    <h2>JavaScript Functions</h2>
+    <p>Explore different types of JavaScript functions.</p>
+
+    <button onclick="functionDeclaration()">Function Declaration</button>
+    <button onclick="functionExpression()">Function Expression</button>
+    <button onclick="arrowFunction()">Arrow Function</button>
+    <button onclick="anonymousFunction()">Anonymous Function</button>
+    <button onclick="initializeApp()">IIFE</button>
+
+    <p id="functionOutput"></p>
+</section>
+
+<section id="events">
+    <h2>JavaScript Events</h2>
+    <p>Test different mouse, keyboard and form events.</p>
+
+    <button id="mouseBtn">Test Mouse Events</button>
+
+    <input type="text" id="keyboardInput"
+           placeholder="Type something here">
+
+    <p id="eventOutput"></p>
+</section>
+
+<section id="triggers">
+    <h2>JavaScript Event Triggers</h2>
+
+    <button id="cartBtn">Add Sample Item</button>
+    <button onclick="autoAddItem()">Auto Add to Cart</button>
+    <button onclick="removeEvent()">Remove Event Listener</button>
+    <button onclick="generateCustomEvent()">Generate Custom Event</button>
+
+    <p id="triggerOutput"></p>
+</section>
+
+<section id="popups">
+    <h2>JavaScript Popup Boxes</h2>
+
+    <button onclick="showAlert()">Alert Box</button>
+    <button onclick="confirmOrder()">Confirm Order</button>
+    <button onclick="enterName()">Enter Customer Name</button>
+
+    <p id="customerOutput"></p>
+</section>
+
+<section id="menu">
+    <h2>Food Menu & Shopping Cart</h2>
+
+    <div id="foodMenu" class="food-container"></div>
+
+    <h2>Shopping Cart </h2>
+
+    <div id="cartItems"></div>
+
+    <div id="bill"></div>
+
+    <button onclick="placeOrder()">Place Order</button>
+</section>
+
+<footer>
+    <p>© 2026 Campus Canteen | Interactive JavaScript Lab</p>
+</footer>
+
+</body>
 </html>
