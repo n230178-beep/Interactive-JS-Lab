@@ -15,7 +15,7 @@ header {
     background-color: #C9E8DC;
     color: #3F4058;
     text-align: center;
-    padding: 30px;
+    padding: 50px;
 }
 
 header h1 {
@@ -39,7 +39,7 @@ nav a {
     margin: 10px;
     font-weight: bold;
     display: inline-block;
-    padding:30px ;
+    padding:10px ;
     border-radius: 20px;
 }
 

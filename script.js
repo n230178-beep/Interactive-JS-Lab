@@ -1,7 +1,3 @@
-// =====================================
-// MODULE 1: VARIABLES AND SCOPE
-// =====================================
-
 const canteenName = "Campus Canteen";
 let cartItems = 0;
 var foodItem = "Veg Fried Rice";
@@ -11,18 +7,12 @@ function exploreVariables() {
     console.log("Canteen Name:", canteenName);
     console.log("Food Item:", foodItem);
     console.log("Cart Items:", cartItems);
-
-    // Global Scope
     let globalMessage = "Welcome to Campus Canteen";
 
     function displayMessage() {
         console.log(globalMessage);
-
-        // Function Scope
         let total = 500;
         console.log("Total Bill:", total);
-
-        // Lexical Scope
         function innerFunction() {
             console.log("Lexical Scope:", total);
         }
@@ -31,8 +21,6 @@ function exploreVariables() {
     }
 
     displayMessage();
-
-    // Block Scope
     if (true) {
         let discount = 50;
         const gst = 5;
@@ -44,12 +32,6 @@ function exploreVariables() {
     alert("Check the Console for Variable Scope!");
 }
 
-
-// =====================================
-// MODULE 2: JAVASCRIPT FUNCTIONS
-// =====================================
-
-// Function Declaration
 function calculateTotal(price, quantity) {
     return price * quantity;
 }
@@ -60,7 +42,6 @@ function functionDeclaration() {
         "Function Declaration: Total = ₹" + result;
 }
 
-// Function Expression
 const calculateGST = function(amount) {
     return amount * 0.05;
 };
@@ -71,7 +52,6 @@ function functionExpression() {
         "Function Expression: GST = ₹" + result;
 }
 
-// Arrow Function
 const calculateDiscount = (amount) => amount * 0.10;
 
 function arrowFunction() {
@@ -79,8 +59,6 @@ function arrowFunction() {
     document.getElementById("functionOutput").innerText =
         "Arrow Function: Discount = ₹" + result;
 }
-
-// Anonymous Function
 function anonymousFunction() {
     document.getElementById("functionOutput").innerText =
         "Anonymous Function: Button Clicked!";
@@ -93,13 +71,6 @@ function initializeApp() {
             "IIFE: Application Initialized!";
     })();
 }
-
-
-// =====================================
-// MODULE 3: JAVASCRIPT EVENTS
-// =====================================
-
-// Mouse Events
 const mouseBtn = document.getElementById("mouseBtn");
 
 mouseBtn.addEventListener("click", function() {
@@ -122,11 +93,6 @@ document.getElementById("keyboardInput")
         "Key Pressed: " + event.key;
 });
 
-
-// =====================================
-// MODULE 4: EVENT TRIGGERS
-// =====================================
-
 const cartBtn = document.getElementById("cartBtn");
 
 function sampleCartEvent() {
@@ -135,27 +101,19 @@ function sampleCartEvent() {
 }
 
 cartBtn.addEventListener("click", sampleCartEvent);
-
-// click()
 function autoAddItem() {
     cartBtn.click();
 }
-
-// removeEventListener()
 function removeEvent() {
     cartBtn.removeEventListener("click", sampleCartEvent);
 
     document.getElementById("triggerOutput").innerText =
         "Event Listener Removed!";
 }
-
-// dispatchEvent()
 document.getElementById("cartItems")
 .addEventListener("cartUpdated", function() {
     console.log("Custom Cart Event Executed!");
 });
-
-// Custom Event
 function generateCustomEvent() {
     const event = new Event("cartUpdated");
 
@@ -165,17 +123,9 @@ function generateCustomEvent() {
         "Custom Event Generated!";
 }
 
-
-// =====================================
-// MODULE 5: POPUP BOXES
-// =====================================
-
-// Alert
 function showAlert() {
     alert("Welcome to Campus Canteen!");
 }
-
-// Confirm
 function confirmOrder() {
     let result = confirm("Do you want to place the order?");
 
@@ -195,12 +145,6 @@ function enterName() {
             "Welcome, " + customerName + "!";
     }
 }
-
-
-// =====================================
-// FOOD MENU AND SHOPPING CART
-// =====================================
-
 const foodItems = [
     { name: "Veg Fried Rice", price: 80 },
     { name: "Chicken Biryani", price: 150 },
@@ -210,8 +154,6 @@ const foodItems = [
 ];
 
 let cart = [];
-
-// Display Food Menu
 function displayMenu() {
 
     let menu = document.getElementById("foodMenu");
@@ -232,8 +174,6 @@ function displayMenu() {
         `;
     });
 }
-
-// Add Items to Cart
 function addToCart(index) {
 
     let item = cart.find(product => product.name === foodItems[index].name);
@@ -250,14 +190,10 @@ function addToCart(index) {
 
     displayCart();
 }
-
-// Increase Quantity
 function increaseQuantity(index) {
     cart[index].quantity++;
     displayCart();
 }
-
-// Decrease Quantity
 function decreaseQuantity(index) {
 
     cart[index].quantity--;
@@ -268,14 +204,10 @@ function decreaseQuantity(index) {
 
     displayCart();
 }
-
-// Remove Item
 function removeItem(index) {
     cart.splice(index, 1);
     displayCart();
 }
-
-// Display Cart and Calculate Bill
 function displayCart() {
 
     let cartArea = document.getElementById("cartItems");
@@ -304,14 +236,8 @@ function displayCart() {
             </div>
         `;
     });
-
-    // GST
     let gst = calculateGST(total);
-
-    // Discount
     let discount = calculateDiscount(total);
-
-    // Final Bill
     let finalAmount = total + gst - discount;
 
     document.getElementById("bill").innerHTML = `
@@ -324,14 +250,9 @@ function displayCart() {
     `;
 
     cartItems = cart.length;
-
-    // Trigger Custom Event
     document.getElementById("cartItems")
     .dispatchEvent(new Event("cartUpdated"));
 }
-
-
-// Place Order
 function placeOrder() {
 
     if (cart.length === 0) {
@@ -363,9 +284,6 @@ function placeOrder() {
         alert("Order Cancelled!");
     }
 }
-
-
-// Initialize Application
 (function() {
     displayMenu();
     console.log("Campus Canteen Application Initialized!");
